@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pastelaria & Sorveteria Sabor & Gelado</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- TOPO -->
+  <header class="top">
+    <img src="Gemini_Generated_Image_b2a1rsb2a1rsb2a1.png" class="logo-redonda" alt="Logo">
+
+    <h1>Pastelaria & Sorveteria</h1>
+    <p>Pastéis Quentinhos, Sorvetes Cremosos e Açaí Delicioso 🍦🥟</p>
+
+    <!-- BOTÃO COM SETA -->
+    <button class="btn seta-btn" onclick="mostrarContato()">
+      Fale Conosco <span class="seta">➜</span>
+    </button>
+
+    <!-- INFORMAÇÕES QUE APARECEM -->
+    <div id="info-topo" class="info-topo">
+      <p>
+        📞 
+        <a href="https://wa.me/5511914787553" target="_blank" class="link-whatsapp">
+          (11) 91478-7553
+        </a>
+      </p>
+
+      <p class="local-topo">
+        📍 Esquina da Escola Antonieta
+      </p>
+
+      <p>
+        📍 
+        <a href="https://www.google.com/maps/search/?api=1&query=Rua+Balão+Mágico+1512"
+           target="_blank"
+           class="link-maps">
+          Rua Balão Mágico, 1512
+        </a>
+      </p>
+    </div>
+  </header>
+
+  <!-- MENU -->
+  <nav class="menu">
+    <a href="#sobre">Sobre</a>
+    <a href="#cardapio">Cardápio</a>
+    <a href="#galeria">Galeria</a>
+    <a href="#contato">Contato</a>
+  </nav>
+
+  <!-- SOBRE -->
+  <section id="sobre" class="section">
+    <div class="container">
+      <h2>Sobre Nós</h2>
+      <p>
+        Somos uma pastelaria e sorveteria especializada em pastéis, tapiocas,
+        refrigerantes, açaí e sorvetes deliciosos.
+        Trabalhamos com qualidade, higiene e muito sabor.
+      </p>
+    </div>
+  </section>
+
+  <!-- CARDÁPIO -->
+  <section id="cardapio" class="section bg-light">
+    <div class="container">
+      <h2>Cardápio</h2>
+
+      <div class="menu-interativo">
+
+        <div class="item">
+          <button onclick="toggleMenu('pastel')">🥟 Pastéis</button>
+          <ul id="pastel" class="lista">
+            <li>Carne</li>
+            <li>Queijo</li>
+            <li>Carne com queijo</li>
+            <li>Pizza</li>
+            <li>Frango com catupiry</li>
+            <li>Calabresa</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <button onclick="toggleMenu('tapioca')">🌯 Tapiocas</button>
+          <ul id="tapioca" class="lista">
+            <li>Queijo</li>
+            <li>Presunto e queijo</li>
+            <li>Frango</li>
+            <li>Brócolis, queijo e bacon</li>
+            <li>Doce (coco / leite condensado)</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <button onclick="toggleMenu('sorvete')">🍦 Sorvetes & Açaí</button>
+          <ul id="sorvete" class="lista">
+            <li>Açaí</li>
+            <li>Palito</li>
+            <li>Copo</li>
+            <li>Casquinha</li>
+            <li>Kinder Ovo</li>
+            <li>Flocos</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- PEDIR AGORA -->
+      <div class="pedir-agora">
+        <a href="https://wa.me/5511914787553?text=Olá,%20gostaria%20de%20fazer%20um%20pedido"
+           target="_blank"
+           class="pedir-btn">
+          📲 Pedir agora no WhatsApp
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- GALERIA -->
+  <section id="galeria" class="section">
+    <div class="container">
+      <h2>Galeria</h2>
+
+      <div class="gallery">
+        <img src="WhatsApp Image 2026-01-15 at 22.11.02.jpeg">
+        <img src="WhatsApp Image 2026-01-15 at 22.11.03 (1).jpeg">
+        <img src="WhatsApp Image 2026-01-15 at 22.11.03.jpeg">
+        <img src="WhatsApp Image 2026-01-15 at 22.11.05 (1).jpeg">
+        <img src="WhatsApp Image 2026-01-15 at 22.11.05 (2).jpeg">
+        <img src="WhatsApp Image 2026-01-15 at 22.11.05.jpeg">
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section id="contato" class="section bg-dark">
+    <div class="container contato">
+      <h2>Contato</h2>
+
+      <p>
+        📞 
+        <a href="https://wa.me/5511914787553" target="_blank" class="link-whatsapp">
+          (11) 91478-7553
+        </a>
+      </p>
+
+      <p class="local-topo">
+        📍 Esquina da Escola Antonieta
+      </p>
+
+      <p>
+        📍 
+        <a href="https://www.google.com/maps/search/?api=1&query=Rua+Balão+Mágico+1512"
+           target="_blank"
+           class="link-maps">
+          Rua Balão Mágico, 1512
+        </a>
+      </p>
+    </div>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer>
+    <p>© 2026 Pastelaria & Sorveteria • Todos os direitos reservados</p>
+  </footer>
+
+  <!-- WHATSAPP FLUTUANTE -->
+  <a href="https://wa.me/5511914787553?text=Olá,%20vi%20o%20site%20e%20gostaria%20de%20fazer%20um%20pedido"
+     class="whatsapp-float"
+     target="_blank">💬</a>
+
+  <!-- JS -->
+  <script>
+    function mostrarContato() {
+      document.getElementById("info-topo").classList.toggle("ativo");
+    }
+
+    function toggleMenu(id) {
+      const lista = document.getElementById(id);
+      lista.style.display = lista.style.display === "block" ? "none" : "block";
+    }
+  </script>
+
+</body>
+</html>
